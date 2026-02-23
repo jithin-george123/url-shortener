@@ -1,0 +1,100 @@
+:root {
+  color-scheme: light;
+}
+
+html.dark {
+  color-scheme: dark;
+}
+
+.panel {
+  animation: fadeIn 0.45s ease;
+}
+
+.input-field {
+  width: 100%;
+  border-radius: 0.75rem;
+  border: 1px solid rgb(203 213 225);
+  background: rgb(255 255 255);
+  padding: 0.6rem 0.8rem;
+  font-size: 0.92rem;
+  transition: box-shadow 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+
+.dark .input-field {
+  border-color: rgb(51 65 85);
+  background: rgb(15 23 42);
+}
+
+.input-field:focus {
+  outline: none;
+  border-color: rgb(14 165 233);
+  box-shadow: 0 0 0 4px rgb(186 230 253 / 0.4);
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 999px;
+  padding: 0.15rem 0.65rem;
+  font-size: 0.74rem;
+  font-weight: 600;
+  background: rgb(224 242 254);
+  color: rgb(3 105 161);
+}
+
+.dark .badge {
+  background: rgb(14 116 144 / 0.35);
+  color: rgb(186 230 253);
+}
+
+.truncate-cell {
+  max-width: 260px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.toast {
+  border-radius: 0.8rem;
+  padding: 0.7rem 0.9rem;
+  color: white;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.2);
+  animation: slideIn 0.25s ease;
+}
+
+.toast-success {
+  background: linear-gradient(135deg, #0284c7, #0891b2);
+}
+
+.toast-error {
+  background: linear-gradient(135deg, #dc2626, #b91c1c);
+}
+
+.timeline-dot {
+  width: 0.65rem;
+  height: 0.65rem;
+  border-radius: 999px;
+  margin-top: 0.35rem;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
